@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="On boredom, surrender, and the moment a place finally lets you in - an essay by Wanderly editor Elena Marín on why the fourth day matters." />
+  <meta name="theme-color" content="#0E3B2E" />
+  <meta name="author" content="Wanderly" />
+  <link rel="canonical" href="https://jawadiftikhar-dev.github.io/wanderly-travel-agency/journal-post.html" />
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Wanderly" />
+  <meta property="og:title" content="Why the best trips are slightly too long | Wanderly" />
+  <meta property="og:description" content="On boredom, surrender, and the moment a place finally lets you in - an essay by Wanderly editor Elena Marín on why the fourth day matters." />
+  <meta property="og:url" content="https://jawadiftikhar-dev.github.io/wanderly-travel-agency/journal-post.html" />
+  <meta property="og:image" content="https://jawadiftikhar-dev.github.io/wanderly-travel-agency/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Why the best trips are slightly too long | Wanderly" />
+  <meta name="twitter:description" content="On boredom, surrender, and the moment a place finally lets you in - an essay by Wanderly editor Elena Marín on why the fourth day matters." />
+  <meta name="twitter:image" content="https://jawadiftikhar-dev.github.io/wanderly-travel-agency/assets/og-image.png" />
+
+  <title>Why the Best Trips Are Slightly Too Long | Wanderly Journal</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+
+  <!-- Fonts: self-hosted (latin + latin-ext) -->
+  <link rel="preload" href="./assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="./styles/fonts.css" />
+
+  <!-- Styles: compiled Tailwind utilities, then the Wanderly design system -->
+  <link rel="stylesheet" href="./styles/tailwind.css">
+  <link rel="stylesheet" href="./styles/design-system.css">
+  <link rel="stylesheet" href="./styles/global.css">
+  <link rel="stylesheet" href="./styles/pages.css">
+
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Announcement bar -->
+  <div id="topbar" class="bg-[color:var(--c-forest)] text-[color:var(--c-ivory)] text-[13px]">
+    <div class="container-x flex items-center justify-between gap-4 py-2">
+      <p class="flex min-w-0 items-center gap-2">
+        <span class="inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-[color:var(--c-terra)] animate-pulse" aria-hidden="true"></span>
+        <span class="truncate">Winter 2026 collection &mdash; 14 new itineraries across Patagonia &amp; Japan.</span>
+      </p>
+      <a href="./itineraries.html" class="ulink topbar-link shrink-0 items-center gap-1">Explore the collection <span aria-hidden="true">&rarr;</span></a>
+      <button type="button" id="topbarClose" class="-my-2 shrink-0 p-2 text-lg leading-none opacity-70 transition-opacity hover:opacity-100" aria-label="Dismiss announcement">&times;</button>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header id="nav" class="sticky top-0 z-40 transition-[background-color,border-color,backdrop-filter] duration-300">
+    <nav class="container-x flex items-center justify-between py-4" aria-label="Main">
+      <a href="./index.html" class="flex items-center gap-2" aria-label="Wanderly home">
+        <svg width="30" height="30" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5" />
+          <path d="M8 20 Q20 6 32 20 Q20 34 8 20Z" stroke="currentColor" stroke-width="1.5" fill="none" />
+          <circle cx="20" cy="20" r="2.5" fill="#C65D3B" />
+        </svg>
+        <span class="font-display text-[22px] leading-none">Wanderly</span>
+      </a>
+      <ul class="site-nav hidden items-center gap-7 text-[15px] lg:flex">
+        <li><a class="ulink" href="./destinations.html">Destinations</a></li>
+        <li><a class="ulink" href="./itineraries.html">Itineraries</a></li>
+        <li><a class="ulink" href="./experiences.html">Experiences</a></li>
+        <li><a class="ulink" href="./journal.html">Journal</a></li>
+        <li><a class="ulink" href="./about.html">About</a></li>
+        <li><a class="ulink" href="./pricing.html">Pricing</a></li>
+      </ul>
+      <div class="flex items-center gap-3">
+        <a href="./contact.html" class="btn-primary header-cta text-[14px]">Plan your trip <svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7V15" /></svg></a>
+        <a href="https://github.com/jawadiftikhar-dev/wanderly-travel-agency" target="_blank" rel="noopener"
+          class="header-download ulink items-center gap-1 text-[14px]">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" /></svg>
+          Download
+        </a>
+        <button id="menuBtn" type="button" class="p-2 lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+          <span class="mb-1.5 block h-[2px] w-6 bg-[color:var(--c-ink)]"></span>
+          <span class="mb-1.5 block h-[2px] w-6 bg-[color:var(--c-ink)]"></span>
+          <span class="block h-[2px] w-4 bg-[color:var(--c-ink)]"></span>
+        </button>
+      </div>
+    </nav>
+    <div id="menu" class="border-t border-[color:var(--c-line)] bg-[color:var(--c-ivory)] lg:hidden" hidden>
+      <nav class="mobile-nav container-x py-6" aria-label="Mobile">
+        <ul class="space-y-1 font-display text-xl">
+          <li><a class="block py-2" href="./destinations.html">Destinations</a></li>
+          <li><a class="block py-2" href="./itineraries.html">Itineraries</a></li>
+          <li><a class="block py-2" href="./experiences.html">Experiences</a></li>
+          <li><a class="block py-2" href="./journal.html">Journal</a></li>
+          <li><a class="block py-2" href="./about.html">About</a></li>
+          <li><a class="block py-2" href="./pricing.html">Pricing</a></li>
+        </ul>
+        <div class="mt-4 flex flex-wrap items-center gap-4 border-t border-[color:var(--c-line)] pt-5">
+          <a href="./contact.html" class="btn-primary">Plan your trip</a>
+          <a href="mailto:hello@wanderly.co" class="ulink text-sm">hello@wanderly.co</a>
+          <a href="https://github.com/jawadiftikhar-dev/wanderly-travel-agency" target="_blank" rel="noopener" class="ulink text-sm">Download this site</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Article header -->
+    <article>
+      <header class="page-hero pb-14">
+        <span class="page-numeral" aria-hidden="true">J</span>
+        <div class="container-x relative max-w-4xl">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <ol>
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./journal.html">Journal</a></li>
+              <li aria-current="page">Essay</li>
+            </ol>
+          </nav>
+          <p class="article-meta mt-8"><span>Essay</span><span class="sep">·</span><span>9 min read</span><span class="sep">·</span><span>18 November 2026</span></p>
+          <h1 class="mt-4 font-display text-[40px] leading-[1.05] sm:text-5xl md:text-6xl balance">
+            Why the best trips are slightly too long
+          </h1>
+          <p class="page-lede">
+            On boredom, surrender, and the moment a place finally lets you in.
+          </p>
+          <div class="mt-8 flex items-center gap-4">
+            <img src="./assets/images/photo-1544005313-94ddf0286df2.jpg"
+              alt="Portrait of editor Elena Marín" loading="lazy" decoding="async"
+              class="h-11 w-11 rounded-full object-cover" />
+            <div class="text-sm">
+              <p class="font-medium">Elena Marín</p>
+              <p class="text-[color:var(--c-mute)]">Europe Editor · Madrid</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Hero image -->
+      <div class="container-x mt-10 max-w-4xl">
+        <div class="zoom aspect-[16/9] overflow-hidden rounded-[var(--r-lg)]">
+          <img loading="eager" src="./assets/images/photo-1512100356356-de1b84283e18.jpg"
+            alt="A small boat on a misty lake" fetchpriority="high" decoding="async"
+            class="h-full w-full object-cover" />
+        </div>
+        <p class="mt-2 text-xs text-[color:var(--c-mute)]">A slow morning on the water - the kind of hour no itinerary can book.</p>
+      </div>
+
+      <!-- Body -->
+      <div class="container-x py-14 md:py-20">
+        <div class="prose-w mx-auto">
+          <p class="drop-cap">
+            The first three days of a trip belong to the person you were at home.
+            You answer emails in your head. You walk toward the sights you were told
+            to see. You photograph a thing before deciding whether you like it. It
+            takes longer than anyone admits to become someone who is actually where
+            they are.
+          </p>
+
+          <h2>The cost of a perfect plan</h2>
+          <p>
+            An efficient itinerary is a beautiful object. It fits on one page, it
+            balances transit times and opening hours, and it makes the people who
+            built it look clever. The trouble is that a trip which ends exactly when
+            the list ends has no room for the thing that makes travel worth its
+            carbon: the unplanned fourth hour, the second visit, the afternoon you
+            cancel everything because the light is good.
+          </p>
+          <p>
+            We see the pattern in our own trips. The memory we keep is rarely the
+            item we booked. It is the second morning at the same café, when the owner
+            stops asking and starts remembering. It is the wrong turn that led to a
+            courtyard with a cat and a fountain and nobody else in it. None of that
+            appears in a proposal. All of it needs space.
+          </p>
+
+          <h2>The fourth day</h2>
+          <p>
+            There is a threshold, and it is different for everyone. On a seven-day
+            trip it arrives around day four. On twelve days, day five or six. Before
+            it, you are a visitor. After it, you are briefly a regular: you know
+            which bakery opens early, you stop checking the map, you have a favourite
+            bench. You get bored.
+          </p>
+          <p>
+            The boredom is not a failure of the destination. It is the doorway. When
+            the novelty runs out, attention turns from the outside to the inside - to
+            the rhythm of the street, the way people greet each other, the small
+            politics of a plaza. This is the part of a place that a weekend cannot
+            reach. A trip that never bores you has probably never let you in.
+          </p>
+
+          <blockquote class="pullquote">
+            A trip that never bores you has probably never let you in.
+          </blockquote>
+
+          <h2>What we build in now</h2>
+          <p>
+            One anchor a day. An afternoon with nothing in it. A repeat - the same
+            restaurant twice, the same walk at two different hours. A day with no
+            transfer and no museum and no "must". In proposals we call them flex
+            days. Our editors call them the good part.
+          </p>
+          <p>
+            Patagonia taught us the hard version of this lesson: weather cancels
+            things, and the days we remember were the ones we did not plan. Lisbon
+            taught us the soft one: leave the last morning empty and the city fills
+            it for you - a market, a tiled church, one more pastel de nata eaten
+            standing up.
+          </p>
+
+          <figure>
+            <img src="./assets/images/photo-1519046904884-53103b34b206.jpg"
+              alt="A quiet beach with clear water" loading="lazy" decoding="async" class="w-full" />
+            <figcaption>Comporta, Portugal - an afternoon we left empty, twice.</figcaption>
+          </figure>
+
+          <h2>The gentle rule</h2>
+          <p>
+            If you must choose between one more city and one more day, choose the
+            day. The city will keep. I once spent a week in Kyoto with a very good
+            list, and I remember almost none of it. The thing I remember is a rainy
+            afternoon on a wooden veranda at Shoren-in, doing nothing for two hours.
+            I have thought about it every year since. Boring hours are the ones that
+            stay.
+          </p>
+          <p>
+            So we plan slightly too long trips now - a day or two past what looks
+            sensible on paper. It is not inefficiency. It is margin: the same margin
+            a good cook leaves in a sauce. A place needs somewhere to land.
+          </p>
+
+          <hr />
+
+          <p class="text-sm text-[color:var(--c-mute)]">
+            <em>Elena Marín is Wanderly's Europe editor, based in Madrid. Her
+              Portugal journey appears in our collection as
+              <a href="./itinerary-detail.html">12 days in Portugal, slowly</a>.</em>
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Related -->
+    <section class="border-t border-[color:var(--c-line)] py-20 md:py-24">
+      <div class="container-x">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="ornament mb-4"><span>Keep reading</span></p>
+            <h2 class="font-display text-3xl md:text-4xl">Three more from the journal.</h2>
+          </div>
+          <a href="./journal.html" class="btn-ghost">The whole journal</a>
+        </div>
+        <div class="mt-10 grid gap-8 md:grid-cols-3">
+          <article class="lift group">
+            <div class="zoom overflow-hidden rounded-[var(--r-md)] aspect-[4/3]">
+              <img src="./assets/images/photo-1504674900247-0877df9cc836.jpg"
+                alt="A plate of freshly prepared local food" loading="lazy" decoding="async"
+                class="h-full w-full object-cover" />
+            </div>
+            <p class="article-meta mt-5"><span>Guide</span><span class="sep">·</span><span>12 min</span></p>
+            <h3 class="mt-2 font-display text-2xl group-hover:text-[color:var(--c-terra-text)] transition-colors">
+              <a href="./journal.html">The 40 tables we'd cross oceans for</a>
+            </h3>
+          </article>
+          <article class="lift group">
+            <div class="zoom overflow-hidden rounded-[var(--r-md)] aspect-[4/3]">
+              <img src="./assets/images/photo-1502602898657-3e91760cbb34.jpg"
+                alt="The Eiffel Tower seen through a narrow Parisian street" loading="lazy" decoding="async"
+                class="h-full w-full object-cover" />
+            </div>
+            <p class="article-meta mt-5"><span>Dispatch</span><span class="sep">·</span><span>6 min</span></p>
+            <h3 class="mt-2 font-display text-2xl group-hover:text-[color:var(--c-terra-text)] transition-colors">
+              <a href="./journal.html">Notes from a very quiet Paris</a>
+            </h3>
+          </article>
+          <article class="lift group">
+            <div class="zoom overflow-hidden rounded-[var(--r-md)] aspect-[4/3]">
+              <img src="./assets/images/photo-1483347756197-71ef80e95f73.jpg"
+                alt="Highland landscape in Iceland" loading="lazy" decoding="async"
+                class="h-full w-full object-cover" />
+            </div>
+            <p class="article-meta mt-5"><span>Dispatch</span><span class="sep">·</span><span>5 min</span></p>
+            <h3 class="mt-2 font-display text-2xl group-hover:text-[color:var(--c-terra-text)] transition-colors">
+              <a href="./journal.html">Aurora, and the art of waiting</a>
+            </h3>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="bg-[color:var(--c-ink)] text-[color:var(--c-ivory)]">
+    <div class="container-x py-20">
+      <div class="grid gap-10 md:grid-cols-12">
+        <div class="md:col-span-4">
+          <a href="./index.html" class="flex items-center gap-2" aria-label="Wanderly home">
+            <svg width="30" height="30" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5" />
+          <path d="M8 20 Q20 6 32 20 Q20 34 8 20Z" stroke="currentColor" stroke-width="1.5" fill="none" />
+          <circle cx="20" cy="20" r="2.5" fill="#C65D3B" />
+        </svg>
+            <span class="font-display text-[22px]">Wanderly</span>
+          </a>
+          <p class="mt-5 max-w-xs text-sm opacity-70">
+            Bespoke travel itineraries, crafted by editors and a thoughtful AI. Est. 2016, London.
+          </p>
+          <p class="mt-4 max-w-xs text-xs opacity-60">
+            A free, open-source travel website template.
+            <a class="ulink text-white" href="https://github.com/jawadiftikhar-dev/wanderly-travel-agency" target="_blank" rel="noopener">Download it on GitHub</a>.
+          </p>
+          <ul class="mt-6 flex gap-3" aria-label="Social media">
+            <li><a href="#" data-placeholder aria-disabled="true" aria-label="Instagram" class="grid h-10 w-10 place-items-center rounded-full border border-white/20 transition hover:bg-white hover:text-[color:var(--c-ink)]"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a></li>
+            <li><a href="#" data-placeholder aria-disabled="true" aria-label="Pinterest" class="grid h-10 w-10 place-items-center rounded-full border border-white/20 transition hover:bg-white hover:text-[color:var(--c-ink)]"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.915 15.452c-.07-.633-.134-1.606.027-2.297.146-.625.938-3.977.938-3.977s-.239-.479-.239-1.187c0-1.113.645-1.943 1.448-1.943.682 0 1.012.512 1.012 1.127 0 .686-.437 1.712-.663 2.663-.188.796.4 1.446 1.185 1.446 1.422 0 2.515-1.5 2.515-3.664 0-1.915-1.377-3.254-3.342-3.254-2.276 0-3.612 1.707-3.612 3.471 0 .688.265 1.425.595 1.826a.24.24 0 0 1 .056.23c-.061.252-.196.796-.222.907-.035.146-.116.177-.268.107-1-.465-1.624-1.926-1.624-3.1 0-2.523 1.834-4.84 5.286-4.84 2.775 0 4.932 1.977 4.932 4.62 0 2.757-1.739 4.976-4.151 4.976-.811 0-1.573-.421-1.834-.919l-.498 1.902c-.181.695-.669 1.566-.995 2.097A8 8 0 1 0 8 0" /></svg></a></li>
+            <li><a href="#" data-placeholder aria-disabled="true" aria-label="YouTube" class="grid h-10 w-10 place-items-center rounded-full border border-white/20 transition hover:bg-white hover:text-[color:var(--c-ink)]"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor"></polygon></svg></a></li>
+            <li><a href="#" data-placeholder aria-disabled="true" aria-label="TikTok" class="grid h-10 w-10 place-items-center rounded-full border border-white/20 transition hover:bg-white hover:text-[color:var(--c-ink)]"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z" /></svg></a></li>
+            <li><a href="#" data-placeholder aria-disabled="true" aria-label="Facebook" class="grid h-10 w-10 place-items-center rounded-full border border-white/20 transition hover:bg-white hover:text-[color:var(--c-ink)]"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951" /></svg></a></li>
+          </ul>
+        </div>
+
+        <nav class="md:col-span-2" aria-label="Explore">
+          <p class="mb-4 text-xs uppercase tracking-widest opacity-60">Explore</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./destinations.html" class="ulink">Destinations</a></li>
+            <li><a href="./itineraries.html" class="ulink">Itineraries</a></li>
+            <li><a href="./experiences.html" class="ulink">Experiences</a></li>
+            <li><a href="./journal.html" class="ulink">Journal</a></li>
+          </ul>
+        </nav>
+
+        <nav class="md:col-span-2" aria-label="Company">
+          <p class="mb-4 text-xs uppercase tracking-widest opacity-60">Company</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./about.html" class="ulink">About</a></li>
+            <li><a href="./editors.html" class="ulink">Editors</a></li>
+            <li><a href="./pricing.html" class="ulink">Pricing</a></li>
+            <li><a href="./contact.html" class="ulink">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav class="md:col-span-2" aria-label="Support">
+          <p class="mb-4 text-xs uppercase tracking-widest opacity-60">Support</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./faq.html" class="ulink">FAQ</a></li>
+            <li><a href="./privacy.html" class="ulink">Privacy</a></li>
+            <li><a href="./terms.html" class="ulink">Terms</a></li>
+            <li><a href="./index.html#newsletter" class="ulink">Newsletter</a></li>
+          </ul>
+        </nav>
+
+        <div class="md:col-span-2">
+          <p class="mb-4 text-xs uppercase tracking-widest opacity-60">Offices</p>
+          <ul class="space-y-2 text-sm opacity-80">
+            <li>London</li>
+            <li>New York</li>
+            <li>Kyoto</li>
+            <li>Cape Town</li>
+          </ul>
+          <p class="mt-4 text-xs opacity-60">GMT &middot; 09:00&ndash;18:00</p>
+        </div>
+      </div>
+
+      <div class="mt-16 flex flex-col gap-4 border-t border-white/15 pt-8 text-xs text-white/60 md:flex-row md:items-center md:justify-between">
+        <p>&copy; 2026 Wanderly Ltd. All journeys reserved.</p>
+        <p class="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <a class="ulink text-white" href="https://github.com/jawadiftikhar-dev/wanderly-travel-agency" target="_blank" rel="noopener">Download this site</a>
+          <span aria-hidden="true">&middot;</span>
+          <span>Built by <a class="ulink text-white" href="https://www.jawadiftikhar.com" target="_blank" rel="noopener">Jawad Iftikhar</a></span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Why the best trips are slightly too long",
+      "description": "On boredom, surrender, and the moment a place finally lets you in.",
+      "image": "./assets/images/photo-1512100356356-de1b84283e18.jpg",
+      "datePublished": "2026-11-18",
+      "dateModified": "2026-11-18",
+      "author": { "@type": "Person", "name": "Elena Marín" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Wanderly",
+        "logo": { "@type": "ImageObject", "url": "https://jawadiftikhar-dev.github.io/wanderly-travel-agency/assets/apple-touch-icon.png" }
+      },
+      "mainEntityOfPage": "https://jawadiftikhar-dev.github.io/wanderly-travel-agency/journal-post.html"
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jawadiftikhar-dev.github.io/wanderly-travel-agency/" },
+        { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://jawadiftikhar-dev.github.io/wanderly-travel-agency/journal.html" },
+        { "@type": "ListItem", "position": 3, "name": "Why the best trips are slightly too long", "item": "https://jawadiftikhar-dev.github.io/wanderly-travel-agency/journal-post.html" }
+      ]
+    }
+  </script>
+
+  <script src="./scripts/core.js"></script>
+  <script src="./scripts/modules.js"></script>
+  <script src="./scripts/bootstrap.js"></script>
+</body>
+
+</html>

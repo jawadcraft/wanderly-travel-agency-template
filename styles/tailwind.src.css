@@ -1,0 +1,13 @@
+/* ==========================================================================
+   TAILWIND CSS v4 - SOURCE ENTRY
+   --------------------------------------------------------------------------
+   Build the static stylesheet with:  npm run build:css
+   Output: styles/tailwind.css  (committed, loaded by every page)
+
+   source(none) disables automatic file detection so only the project's own
+   HTML and JavaScript are scanned for utility classes.
+   ========================================================================== */
+@import "tailwindcss" source(none);
+
+@source "../*.html";
+@source "../scripts/*.js";

@@ -1,0 +1,1119 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="keywords"
+    content="free travel website template, free website download, open source website template, HTML CSS JavaScript website, Tailwind CSS template, multipage website template, bespoke travel, travel itinerary planner" />
+  <meta name="description"
+    content="Wanderly is a luxury travel studio crafting bespoke, editor-curated itineraries across 142 countries. AI-assisted planning, human discernment, and 24/7 concierge." />
+  <meta name="theme-color" content="#0E3B2E" />
+  <meta name="author" content="Wanderly" />
+  <link rel="canonical" href="https://jawadiftikhar-dev.github.io/wanderly-travel-agency/" />
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Wanderly" />
+  <meta property="og:title" content="Wanderly — Bespoke Travel Itineraries" />
+  <meta property="og:description"
+    content="Craft your next journey with AI-assisted, human-curated itineraries across 142 countries." />
+  <meta property="og:url" content="https://jawadiftikhar-dev.github.io/wanderly-travel-agency/" />
+  <meta property="og:image" content="https://jawadiftikhar-dev.github.io/wanderly-travel-agency/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Wanderly — Bespoke Travel Itineraries" />
+  <meta name="twitter:description"
+    content="Craft your next journey with AI-assisted, human-curated itineraries across 142 countries." />
+  <meta name="twitter:image" content="https://jawadiftikhar-dev.github.io/wanderly-travel-agency/assets/og-image.png" />
+
+  <title>Wanderly — Bespoke Travel Itineraries, Thoughtfully Crafted</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+
+  <!-- Fonts: self-hosted (latin + latin-ext) -->
+  <link rel="preload" href="./assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="./styles/fonts.css" />
+
+  <!-- Styles: compiled Tailwind utilities, then the Wanderly design system -->
+  <link rel="stylesheet" href="./styles/tailwind.css">
+  <link rel="stylesheet" href="./styles/design-system.css">
+  <link rel="stylesheet" href="./styles/global.css">
+  <link rel="stylesheet" href="./styles/pages.css">
+
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TravelAgency",
+      "name": "Wanderly",
+      "url": "https://jawadiftikhar-dev.github.io/wanderly-travel-agency/",
+      "logo": "https://jawadiftikhar-dev.github.io/wanderly-travel-agency/assets/apple-touch-icon.png",
+      "image": "https://jawadiftikhar-dev.github.io/wanderly-travel-agency/assets/og-image.png",
+      "description": "A luxury travel studio crafting bespoke, editor-curated itineraries across 142 countries.",
+      "email": "hello@wanderly.co",
+      "telephone": "+44-20-4577-0011",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "17 Bloomsbury Square",
+        "addressLocality": "London",
+        "postalCode": "WC1A 2PL",
+        "addressCountry": "GB"
+      },
+      "priceRange": "$$$"
+    }
+  </script>
+
+</head>
+
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Announcement bar -->
+  <div id="topbar" class="bg-[color:var(--c-forest)] text-[color:var(--c-ivory)] text-[13px]">
+    <div class="container-x flex items-center justify-between gap-4 py-2">
+      <p class="flex min-w-0 items-center gap-2">
+        <span class="inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-[color:var(--c-terra)] animate-pulse" aria-hidden="true"></span>
+        <span class="truncate">Winter 2026 collection &mdash; 14 new itineraries across Patagonia &amp; Japan.</span>
+      </p>
+      <a href="./itineraries.html" class="ulink topbar-link shrink-0 items-center gap-1">Explore the collection <span aria-hidden="true">&rarr;</span></a>
+      <button type="button" id="topbarClose" class="-my-2 shrink-0 p-2 text-lg leading-none opacity-70 transition-opacity hover:opacity-100" aria-label="Dismiss announcement">&times;</button>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header id="nav" class="sticky top-0 z-40 transition-[background-color,border-color,backdrop-filter] duration-300">
+    <nav class="container-x flex items-center justify-between py-4" aria-label="Main">
+      <a href="./index.html" class="flex items-center gap-2" aria-label="Wanderly home">
+        <svg width="30" height="30" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5" />
+          <path d="M8 20 Q20 6 32 20 Q20 34 8 20Z" stroke="currentColor" stroke-width="1.5" fill="none" />
+          <circle cx="20" cy="20" r="2.5" fill="#C65D3B" />
+        </svg>
+        <span class="font-display text-[22px] leading-none">Wanderly</span>
+      </a>
+      <ul class="site-nav hidden items-center gap-7 text-[15px] lg:flex">
+        <li><a class="ulink" href="./destinations.html">Destinations</a></li>
+        <li><a class="ulink" href="./itineraries.html">Itineraries</a></li>
+        <li><a class="ulink" href="./experiences.html">Experiences</a></li>
+        <li><a class="ulink" href="./journal.html">Journal</a></li>
+        <li><a class="ulink" href="./about.html">About</a></li>
+        <li><a class="ulink" href="./pricing.html">Pricing</a></li>
+      </ul>
+      <div class="flex items-center gap-3">
+        <a href="./contact.html" class="btn-primary header-cta text-[14px]">Plan your trip <svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7V15" /></svg></a>
+        <a href="https://github.com/jawadiftikhar-dev/wanderly-travel-agency" target="_blank" rel="noopener"
+          class="header-download ulink items-center gap-1 text-[14px]">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" /></svg>
+          Download
+        </a>
+        <button id="menuBtn" type="button" class="p-2 lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+          <span class="mb-1.5 block h-[2px] w-6 bg-[color:var(--c-ink)]"></span>
+          <span class="mb-1.5 block h-[2px] w-6 bg-[color:var(--c-ink)]"></span>
+          <span class="block h-[2px] w-4 bg-[color:var(--c-ink)]"></span>
+        </button>
+      </div>
+    </nav>
+    <div id="menu" class="border-t border-[color:var(--c-line)] bg-[color:var(--c-ivory)] lg:hidden" hidden>
+      <nav class="mobile-nav container-x py-6" aria-label="Mobile">
+        <ul class="space-y-1 font-display text-xl">
+          <li><a class="block py-2" href="./destinations.html">Destinations</a></li>
+          <li><a class="block py-2" href="./itineraries.html">Itineraries</a></li>
+          <li><a class="block py-2" href="./experiences.html">Experiences</a></li>
+          <li><a class="block py-2" href="./journal.html">Journal</a></li>
+          <li><a class="block py-2" href="./about.html">About</a></li>
+          <li><a class="block py-2" href="./pricing.html">Pricing</a></li>
+        </ul>
+        <div class="mt-4 flex flex-wrap items-center gap-4 border-t border-[color:var(--c-line)] pt-5">
+          <a href="./contact.html" class="btn-primary">Plan your trip</a>
+          <a href="mailto:hello@wanderly.co" class="ulink text-sm">hello@wanderly.co</a>
+          <a href="https://github.com/jawadiftikhar-dev/wanderly-travel-agency" target="_blank" rel="noopener" class="ulink text-sm">Download this site</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="relative overflow-hidden pt-10 pb-24 md:pt-16 md:pb-32">
+      <!-- decorative compass -->
+      <div class="absolute -top-20 -right-20 w-[420px] h-[420px] opacity-[0.07] compass pointer-events-none"
+        aria-hidden="true">
+        <svg aria-hidden="true" viewBox="0 0 400 400" fill="none" stroke="#0E3B2E" stroke-width="1">
+          <circle cx="200" cy="200" r="190" />
+          <circle cx="200" cy="200" r="150" />
+          <circle cx="200" cy="200" r="110" />
+          <path d="M200 10v380M10 200h380M50 50l300 300M350 50L50 350" />
+          <polygon points="200,30 210,200 200,370 190,200" fill="#0E3B2E" />
+        </svg>
+      </div>
+
+      <div class="container-x grid lg:grid-cols-12 gap-12 items-end">
+        <div class="lg:col-span-7">
+          <p class="ornament mb-7 reveal">
+            <span>Est. 2016 — Bespoke travel, reimagined</span>
+          </p>
+          <h1 class="font-display text-[44px] leading-[1.02] sm:text-6xl md:text-7xl lg:text-[88px] balance reveal">
+            Itineraries crafted like
+            <em class="italic font-light text-[color:var(--c-terra)]">love letters</em>
+            to the world.
+          </h1>
+          <p class="mt-7 max-w-xl text-[color:var(--c-mute)] text-lg leading-relaxed reveal">
+            Wanderly pairs seasoned travel editors with an AI concierge to
+            design journeys that feel effortless, surprising, and entirely
+            yours — from a 72-hour Kyoto pilgrimage to a 21-day Patagonia
+            expedition.
+          </p>
+
+          <!-- Trip composer -->
+          <form id="tripComposer" action="./index.html#planner"
+            class="mt-10 bg-white border border-[color:var(--c-line)] rounded-[var(--r-xl)] p-3 md:p-4 shadow-[var(--shadow-md)] reveal">
+            <div class="trip-composer-grid grid grid-cols-2 md:grid-cols-4 gap-2 md:gap-0 md:divide-x divide-[color:var(--c-line)]">
+              <label class="p-3 md:p-4 block cursor-pointer">
+                <span class="block text-[11px] uppercase tracking-widest text-[color:var(--c-mute)] mb-1">Where
+                  to</span>
+                <input type="text" placeholder="Any destination"
+                  class="w-full bg-transparent outline-none font-display text-base placeholder:text-[color:var(--c-ink)]" />
+              </label>
+              <label class="p-3 md:p-4 block cursor-pointer">
+                <span class="block text-[11px] uppercase tracking-widest text-[color:var(--c-mute)] mb-1">When</span>
+                <input type="date" aria-label="Approximate travel dates"
+                  class="w-full bg-transparent outline-none font-display text-base text-[color:var(--c-ink)]" />
+              </label>
+              <label class="p-3 md:p-4 block cursor-pointer">
+                <span
+                  class="block text-[11px] uppercase tracking-widest text-[color:var(--c-mute)] mb-1">Travelers</span>
+                <select class="w-full bg-transparent outline-none font-display text-base appearance-none">
+                  <option>2 adults</option>
+                  <option>Solo</option>
+                  <option>Couple</option>
+                  <option>Family</option>
+                  <option>Group</option>
+                </select>
+              </label>
+              <label class="p-3 md:p-4 block cursor-pointer">
+                <span class="block text-[11px] uppercase tracking-widest text-[color:var(--c-mute)] mb-1">Mood</span>
+                <select class="w-full bg-transparent outline-none font-display text-base appearance-none">
+                  <option>Slow &amp; cultural</option>
+                  <option>Adventure</option>
+                  <option>Romance</option>
+                  <option>Wellness</option>
+                  <option>Culinary</option>
+                </select>
+              </label>
+            </div>
+            <button type="submit" class="btn-primary justify-center md:rounded-[18px] mt-5">
+              Design my trip
+              <svg aria-hidden="true" class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M7 17L17 7M17 7H9M17 7V15" />
+              </svg>
+            </button>
+          </form>
+
+          <div class="mt-8 flex flex-wrap items-center gap-6 text-sm text-[color:var(--c-mute)] reveal">
+            <div class="flex -space-x-2">
+              <div
+                class="w-8 h-8 rounded-full bg-[color:var(--c-sage)] border-2 border-[color:var(--c-ivory)] grid place-items-center text-xs text-white">
+                A
+              </div>
+              <div
+                class="w-8 h-8 rounded-full bg-[color:var(--c-terra)] border-2 border-[color:var(--c-ivory)] grid place-items-center text-xs text-white">
+                M
+              </div>
+              <div
+                class="w-8 h-8 rounded-full bg-[color:var(--c-gold)] border-2 border-[color:var(--c-ivory)] grid place-items-center text-xs text-white">
+                J
+              </div>
+              <div
+                class="w-8 h-8 rounded-full bg-[color:var(--c-forest)] border-2 border-[color:var(--c-ivory)] grid place-items-center text-xs text-white">
+                +
+              </div>
+            </div>
+            <p>
+              Loved by
+              <strong class="text-[color:var(--c-ink)]">48,000+</strong>
+              travelers across 142 countries
+            </p>
+            <div class="flex items-center gap-1" aria-label="Rated 4.9 out of 5">
+              <span class="text-[color:var(--c-gold)]" aria-hidden="true">★★★★★</span><span class="ml-1">4.9 / 5</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero visual stack -->
+        <div class="lg:col-span-5 relative reveal">
+          <div class="relative aspect-[4/5] rounded-[var(--r-xl)] overflow-hidden zoom shadow-[var(--shadow-lg)]">
+            <img src="./assets/images/photo-1506929562872-bb421503ef21.jpg"
+              alt="A serene tropical coastline with palms swaying over white sand" loading="eager"
+              fetchpriority="high" decoding="async" />
+          </div>
+          <div
+            class="absolute -left-6 -bottom-6 w-48 h-60 rounded-[var(--r-lg)] overflow-hidden zoom shadow-[var(--shadow-lg)] hidden md:block border-4 border-[color:var(--c-ivory)]">
+            <img decoding="async" src="./assets/images/photo-1528164344705-47542687000d.jpg"
+              alt="Ancient temple in Kyoto at dawn" loading="lazy" class="h-60" />
+          </div>
+          <div
+            class="absolute -right-4 top-8 bg-white rounded-[var(--r-md)] p-4 shadow-[var(--shadow-md)] border border-[color:var(--c-line)] hidden md:block max-w-[220px]">
+            <p class="text-[11px] uppercase tracking-widest text-[color:var(--c-mute)] mb-1">
+              Today's pick
+            </p>
+            <p class="font-display text-lg leading-tight">
+              12 days along the Amalfi coast
+            </p>
+            <div class="mt-3 flex items-center gap-2 text-xs text-[color:var(--c-mute)]">
+              <span class="chip"><span class="dot"></span>AI + human</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRUST / PRESS MARQUEE ============ -->
+    <section class="py-10 border-y border-[color:var(--c-line)] bg-[color:var(--c-paper)] overflow-hidden">
+      <div class="container-x mb-4 flex items-center justify-between gap-4">
+        <p class="text-xs uppercase tracking-[.25em] text-[color:var(--c-mute)]">
+          As featured in
+        </p>
+        <p class="text-xs uppercase tracking-[.25em] text-[color:var(--c-mute)] hidden md:block">
+          Trusted by Condé Nast, AFAR, NatGeo &amp; more
+        </p>
+      </div>
+      <div class="overflow-hidden relative" aria-hidden="true">
+        <div class="marquee text-[color:var(--c-forest)] font-display text-2xl md:text-3xl opacity-80">
+          <span>Condé Nast Traveler</span><span>·</span><span>AFAR</span><span>·</span><span>National
+            Geographic</span><span>·</span><span>Monocle</span><span>·</span><span>The New York
+            Times</span><span>·</span><span>Vogue</span><span>·</span><span>Financial Times — How to Spend
+            It</span><span>·</span>
+          <span>Condé Nast Traveler</span><span>·</span><span>AFAR</span><span>·</span><span>National
+            Geographic</span><span>·</span><span>Monocle</span><span>·</span><span>The New York
+            Times</span><span>·</span><span>Vogue</span><span>·</span><span>Financial Times — How to Spend
+            It</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="py-24 md:py-32">
+      <div class="container-x">
+        <div class="max-w-3xl reveal">
+          <p class="ornament mb-5"><span>The Wanderly method</span></p>
+          <h2 class="font-display text-4xl md:text-5xl lg:text-6xl balance">
+            Four quiet steps. One remarkable journey.
+          </h2>
+        </div>
+
+        <ol class="mt-16 grid md:grid-cols-2 lg:grid-cols-4 gap-8 reveal-stagger" id="steps">
+          <li class="relative">
+            <div class="font-display text-[color:var(--c-terra)] text-2xl mb-4">
+              01
+            </div>
+            <h3 class="font-display text-2xl mb-3">Tell us a little</h3>
+            <p class="text-[color:var(--c-mute)] leading-relaxed">
+              A five-minute questionnaire — your tempo, curiosities,
+              allergies, and the small rituals that make you feel at home.
+            </p>
+          </li>
+          <li class="relative">
+            <div class="font-display text-[color:var(--c-terra)] text-2xl mb-4">
+              02
+            </div>
+            <h3 class="font-display text-2xl mb-3">We draft three routes</h3>
+            <p class="text-[color:var(--c-mute)] leading-relaxed">
+              Your editor and our AI collaborator sketch three distinct
+              itineraries — from serene to spirited — within 48 hours.
+            </p>
+          </li>
+          <li class="relative">
+            <div class="font-display text-[color:var(--c-terra)] text-2xl mb-4">
+              03
+            </div>
+            <h3 class="font-display text-2xl mb-3">Refine, together</h3>
+            <p class="text-[color:var(--c-mute)] leading-relaxed">
+              Tweak a lunch, swap a hotel, add a private guide. Our concierge
+              responds in minutes, not days.
+            </p>
+          </li>
+          <li class="relative">
+            <div class="font-display text-[color:var(--c-terra)] text-2xl mb-4">
+              04
+            </div>
+            <h3 class="font-display text-2xl mb-3">Go, with us on call</h3>
+            <p class="text-[color:var(--c-mute)] leading-relaxed">
+              A beautifully bound trip book in your inbox, 24/7 support on the
+              road, and quiet surprises along the way.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+
+    <!-- ============ INTERACTIVE SLIDER SECTION: AI vs HUMAN ============ -->
+    <section id="co-creation" class="py-24 md:py-32">
+      <div class="container-x">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-5 reveal">
+            <p class="ornament mb-5"><span>The Co-Creation Standard</span></p>
+            <h2 class="font-display text-4xl md:text-5xl lg:text-6xl balance">
+              Where artificial intelligence meets human discernment.
+            </h2>
+            <p class="mt-6 text-[color:var(--c-mute)] text-base leading-relaxed">
+              An automated itinerary generator can map logistics, but it
+              cannot sit down with a restaurant owner or spot a hidden garden
+              gate.
+            </p>
+            <p class="mt-4 text-[color:var(--c-mute)] text-base leading-relaxed">
+              Slide the handle on the map preview to see how our human editors
+              elevate a standard algorithmic plan into an immersive local
+              story.
+            </p>
+            <div class="mt-8 flex gap-6">
+              <div>
+                <p class="font-display text-3xl text-[color:var(--c-terra)]">
+                  AI
+                </p>
+                <p class="text-xs text-[color:var(--c-mute)]">
+                  Logistical baseline
+                </p>
+              </div>
+              <div class="border-l border-[color:var(--c-line)] pl-6">
+                <p class="font-display text-3xl text-[color:var(--c-forest)]">
+                  Human Editor
+                </p>
+                <p class="text-xs text-[color:var(--c-mute)]">
+                  Sensory detail &amp; access
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Slide Panel Container -->
+          <div class="lg:col-span-7 reveal">
+            <div class="split-container select-none" id="splitContainer" tabindex="0" role="slider"
+              aria-label="Compare the AI draft with the human-edited itinerary" aria-valuemin="0" aria-valuemax="100"
+              aria-valuenow="50" aria-valuetext="50 percent human-curated">
+
+              <!-- Behind Panel: AI Draft (Grey/Standard) -->
+              <div class="split-panel panel-ai">
+                <div class="split-inner p-8 md:p-12 h-full flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between">
+                      <span class="text-xs uppercase tracking-widest font-mono text-neutral-500">System Draft
+                        #0381</span>
+                      <span class="text-xs font-mono px-2 py-0.5 border border-neutral-400 rounded mr-20">AI
+                        Baseline</span>
+                    </div>
+                    <h4 class="font-display text-3xl mt-8 text-neutral-800">Day 4: Kyoto Imperial Outing</h4>
+                    <p class="text-sm mt-4 text-neutral-600 max-w-md leading-relaxed">
+                      10:00 AM — Arrive at Kyoto Imperial Palace. Standard walking tour of the gardens. <br><br>
+                      12:30 PM — Lunch at a high-rated noodle shop in downtown Kamigyo (suggested by web
+                      algorithm).<br><br>
+                      03:00 PM — Taxi transfer to Arashiyama district. Crowded paths; expected wait times: 45 minutes.
+                    </p>
+                  </div>
+                  <div class="text-xs font-mono text-neutral-400">
+                    Calculated via transit algorithms and public ratings indexes.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Sliding Panel: Human Vetted (Forest Green/Warm Accent) -->
+              <div class="split-panel panel-human" id="humanPanel">
+                <div class="split-inner p-8 md:p-12 h-full flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between">
+                      <span class="text-xs uppercase tracking-widest text-[color:var(--c-terra)] font-semibold">Kyoto,
+                        Curated by Hiroshi</span>
+                      <span
+                        class="text-xs font-semibold px-2 py-0.5 bg-[color:var(--c-terra)] text-white rounded mr-20">Editor
+                        Vetted</span>
+                    </div>
+                    <h4 class="font-display text-3xl mt-8 text-[color:var(--c-ivory)]">Day 4: Quiet Moss &amp; Early
+                      Light</h4>
+                    <p class="text-sm mt-4 text-[color:var(--c-ivory)] opacity-90 leading-relaxed max-w-md">
+                      07:30 AM — Guided walk through the inner bamboo paths before public entry. <br><br>
+                      11:30 AM — Private lunch at a private villa garden, reserved directly with the resident
+                      chef.<br><br>
+                      02:30 PM — Studio visit with a third-generation indigo textile artisan in a quiet residential
+                      quarter.
+                    </p>
+                  </div>
+                  <div class="text-xs text-[color:var(--c-sage)] font-semibold">
+                    Adjusted for route privacy, optimal light, and local artist relationships.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Handle Control -->
+              <div class="split-handle" id="splitHandle"></div>
+              <div class="split-button" id="splitButton" aria-hidden="true">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M8 7l-5 5 5 5M16 7l5 5-5 5" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AI ITINERARY BUILDER PREVIEW ============ -->
+    <section id="planner" class="py-24 md:py-32 bg-[color:var(--c-paper)] border-y border-[color:var(--c-line)]">
+      <div class="container-x grid lg:grid-cols-2 gap-16 items-center">
+        <div class="reveal">
+          <p class="ornament mb-5"><span>Meet your co-pilot</span></p>
+          <h2 class="font-display text-4xl md:text-5xl lg:text-6xl balance">
+            An AI that plans like a <em class="italic">local</em>, edits like
+            a critic.
+          </h2>
+          <p class="mt-6 text-[color:var(--c-mute)] text-lg leading-relaxed max-w-lg">
+            Trained on 14 years of editor notes, 320,000 traveler reviews, and
+            real-time availability from 2,100 boutique properties. It drafts —
+            your human editor refines.
+          </p>
+
+          <ul class="mt-8 space-y-4 text-[15px]" role="list">
+            <li class="flex gap-4">
+              <span
+                class="mt-2 w-6 h-6 rounded-full bg-[color:var(--c-forest)]/10 grid place-items-center text-[color:var(--c-forest)] text-xs">✓</span>
+              <div>
+                <strong>Hyper-personalized pacing.</strong>
+                <span class="text-[color:var(--c-mute)]">Never too rushed, never idle.</span>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <span
+                class="mt-2 w-6 h-6 rounded-full bg-[color:var(--c-forest)]/10 grid place-items-center text-[color:var(--c-forest)] text-xs">✓</span>
+              <div>
+                <strong>Reservable in one tap.</strong>
+                <span class="text-[color:var(--c-mute)]">Hotels, tables, trains — all confirmed.</span>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <span
+                class="mt-2 w-6 h-6 rounded-full bg-[color:var(--c-forest)]/10 grid place-items-center text-[color:var(--c-forest)] text-xs">✓</span>
+              <div>
+                <strong>Transparent budget.</strong>
+                <span class="text-[color:var(--c-mute)]">Adjust the dial, we rebuild the trip.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="mt-10 flex flex-wrap gap-3">
+            <a href="./pricing.html" class="btn-primary">Start a free draft
+              <svg aria-hidden="true" class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M7 17L17 7M17 7H9M17 7V15" />
+              </svg>
+            </a>
+            <a href="#mood" class="btn-ghost">Watch 90-second demo</a>
+          </div>
+        </div>
+
+        <!-- Mock builder UI (Dynamic & Interactive Sandbox Card) -->
+        <div class="reveal relative">
+          <div class="bg-white border border-[color:var(--c-line)] rounded-[var(--r-xl)] p-5 shadow-[var(--shadow-lg)]"
+            id="livePreviewBox">
+            <div class="flex items-center gap-1.5 mb-4">
+              <span class="w-2.5 h-2.5 rounded-full bg-[color:var(--c-terra)]"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-[color:var(--c-gold)]"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-[color:var(--c-sage)]"></span>
+              <span class="ml-auto text-xs text-[color:var(--c-mute)]" id="liveUrl">wanderly.app/drafts/kyoto</span>
+            </div>
+
+            <div class="rounded-[var(--r-md)] overflow-hidden aspect-video relative mb-4">
+              <img decoding="async" loading="lazy" src="./assets/images/photo-1493976040374-85c8e12f0c0e.jpg"
+                alt="Kyoto bamboo grove at dawn" class="absolute inset-0 w-full h-full object-cover" id="liveImg" />
+              <div class="absolute bottom-3 left-3 bg-white/95 rounded-lg px-3 py-2 text-xs">
+                <p class="font-medium" id="liveDayTitle">
+                  Day 3 · Arashiyama, 06:40
+                </p>
+                <p class="text-[color:var(--c-mute)]" id="liveDaySub">
+                  Private bamboo grove walk before crowds
+                </p>
+              </div>
+            </div>
+
+            <!-- Sandbox Live Option Selectors -->
+            <div class="mb-4 space-y-3 bg-[color:var(--c-paper)] p-3 rounded-xl border border-[color:var(--c-line)]">
+              <div class="flex flex-col gap-1">
+                <span
+                  class="text-[10px] uppercase tracking-wider text-[color:var(--c-mute)] font-semibold">Destination</span>
+                <div class="flex flex-wrap gap-1.5" id="sandboxDest" role="group" aria-label="Destination">
+                  <button type="button" data-val="Kyoto" class="pill-btn pill-btn--sm" aria-pressed="true">Kyoto</button>
+                  <button type="button" data-val="Patagonia" class="pill-btn pill-btn--sm"
+                    aria-pressed="false">Patagonia</button>
+                  <button type="button" data-val="Amalfi" class="pill-btn pill-btn--sm"
+                    aria-pressed="false">Amalfi</button>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <div class="flex flex-col gap-1">
+                  <span
+                    class="text-[10px] uppercase tracking-wider text-[color:var(--c-mute)] font-semibold">Pace</span>
+                  <div class="flex gap-1" id="sandboxPace" role="group" aria-label="Pace">
+                    <button type="button" data-val="Quiet" class="pill-btn pill-btn--sm"
+                      aria-pressed="true">Quiet</button>
+                    <button type="button" data-val="Active" class="pill-btn pill-btn--sm"
+                      aria-pressed="false">Active</button>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <span
+                    class="text-[10px] uppercase tracking-wider text-[color:var(--c-mute)] font-semibold">Focus</span>
+                  <div class="flex flex-wrap gap-1" id="sandboxVibe" role="group" aria-label="Focus">
+                    <button type="button" data-val="Cultural" class="pill-btn pill-btn--sm"
+                      aria-pressed="true">Cultural</button>
+                    <button type="button" data-val="Culinary" class="pill-btn pill-btn--sm"
+                      aria-pressed="false">Culinary</button>
+                    <button type="button" data-val="Adventure" class="pill-btn pill-btn--sm"
+                      aria-pressed="false">Adventure</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="space-y-2" id="liveDayList">
+              <!-- Dynamically rendered via JS Sandbox Engine -->
+            </div>
+
+            <div class="mt-4 flex items-center justify-between pt-4 border-t border-[color:var(--c-line)]">
+              <div>
+                <p class="text-xs uppercase tracking-widest text-[color:var(--c-mute)]">
+                  Total estimate
+                </p>
+                <p class="font-display text-2xl" id="livePrice">
+                  $5,240
+                  <span class="text-sm text-[color:var(--c-mute)] font-sans">· 2 travelers</span>
+                </p>
+              </div>
+              <button class="btn-primary text-sm" id="btnLiveRegen">
+                Regenerate
+              </button>
+            </div>
+          </div>
+          <!-- floating badge -->
+          <div
+            class="absolute -top-6 -right-4 bg-[color:var(--c-forest)] text-white rounded-2xl px-4 py-3 shadow-[var(--shadow-md)] hidden md:block">
+            <p class="text-[11px] uppercase tracking-widest opacity-80">
+              Draft in
+            </p>
+            <p class="font-display text-2xl">48h</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ============ TRAVEL STYLES TABS ============ -->
+    <section class="py-24 md:py-32 bg-[color:var(--c-forest)] text-[color:var(--c-ivory)]">
+      <div class="container-x">
+        <div class="max-w-2xl reveal">
+          <p class="ornament mb-5 text-[color:var(--c-ivory)]/60">
+            <span>By travel style</span>
+          </p>
+          <h2 class="font-display text-4xl md:text-5xl lg:text-6xl balance">
+            How do you like to travel?
+          </h2>
+          <p class="mt-5 opacity-70">
+            Pick a mood. We'll surface the itineraries that feel most like
+            you.
+          </p>
+        </div>
+
+        <div class="mt-12 flex flex-wrap gap-2 reveal" role="tablist" aria-label="Travel styles" id="styleTabs">
+          <button type="button" role="tab" id="styleTab-0" aria-controls="styleGrid" aria-selected="true"
+            class="tab-btn">
+            Slow &amp; cultural
+          </button>
+          <button type="button" role="tab" id="styleTab-1" aria-controls="styleGrid" aria-selected="false"
+            class="tab-btn">
+            Adventure
+          </button>
+          <button type="button" role="tab" id="styleTab-2" aria-controls="styleGrid" aria-selected="false"
+            class="tab-btn">
+            Romance
+          </button>
+          <button type="button" role="tab" id="styleTab-3" aria-controls="styleGrid" aria-selected="false"
+            class="tab-btn">
+            Culinary
+          </button>
+          <button type="button" role="tab" id="styleTab-4" aria-controls="styleGrid" aria-selected="false"
+            class="tab-btn">
+            Wellness
+          </button>
+          <button type="button" role="tab" id="styleTab-5" aria-controls="styleGrid" aria-selected="false"
+            class="tab-btn">
+            Family
+          </button>
+        </div>
+
+        <div id="styleGrid" class="mt-10 grid md:grid-cols-3 gap-5" role="tabpanel" aria-labelledby="styleTab-0"
+          tabindex="0">
+          <!-- populated by JS -->
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ============ STATISTICS COUNTER ============ -->
+    <section class="py-24 bg-[color:var(--c-paper)] border-y border-[color:var(--c-line)]">
+      <div class="container-x grid grid-cols-2 lg:grid-cols-4 gap-10 text-center md:text-left">
+        <div class="reveal">
+          <p class="font-display text-5xl md:text-6xl ticker" data-target="142">
+            0
+          </p>
+          <p class="mt-2 text-[color:var(--c-mute)] text-sm">
+            Countries covered
+          </p>
+        </div>
+        <div class="reveal">
+          <p class="font-display text-5xl md:text-6xl ticker" data-target="48000" data-suffix="+">
+            0
+          </p>
+          <p class="mt-2 text-[color:var(--c-mute)] text-sm">
+            Travelers hosted
+          </p>
+        </div>
+        <div class="reveal">
+          <p class="font-display text-5xl md:text-6xl ticker" data-target="98" data-suffix="%">
+            0
+          </p>
+          <p class="mt-2 text-[color:var(--c-mute)] text-sm">
+            Would book again
+          </p>
+        </div>
+        <div class="reveal">
+          <p class="font-display text-5xl md:text-6xl ticker" data-target="2100" data-suffix="+">
+            0
+          </p>
+          <p class="mt-2 text-[color:var(--c-mute)] text-sm">
+            Boutique partner hotels
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ============ THE WANDERLY DIFFERENCE / PHILOSOPHY ============ -->
+    <section class="py-24 md:py-32 bg-[color:var(--c-forest)] text-[color:var(--c-ivory)]">
+      <div class="container-x">
+        <div class="max-w-3xl mb-16 reveal">
+          <p class="ornament mb-5 text-[color:var(--c-ivory)]/60">
+            <span>Our Ethos</span>
+          </p>
+          <h2 class="font-display text-4xl md:text-5xl lg:text-6xl balance">
+            Travel that gives back as much as it takes.
+          </h2>
+          <p class="mt-6 text-[color:var(--c-ivory)]/80 text-lg leading-relaxed">
+            We believe in slow travel, supporting local economies, and
+            preserving the environments we explore. Every journey booked
+            through Wanderly contributes to grassroots conservation efforts.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-10 reveal-stagger border-t border-[color:var(--c-ivory)]/20 pt-16">
+          <div>
+            <div
+              class="w-12 h-12 rounded-full border border-[color:var(--c-terra)] flex items-center justify-center text-[color:var(--c-terra)] mb-5">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z" />
+                <line x1="16" y1="8" x2="2" y2="22" />
+                <line x1="17.5" y1="15" x2="9" y2="15" />
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl mb-3">Carbon Conscious</h3>
+            <p class="opacity-70 text-sm leading-relaxed">
+              We calculate the carbon footprint of your entire trip—flights,
+              stays, and transfers—and offset it by 150% through certified
+              reforestation projects in the Amazon and Southeast Asia.
+            </p>
+          </div>
+          <div>
+            <div
+              class="w-12 h-12 rounded-full border border-[color:var(--c-gold)] flex items-center justify-center text-[color:var(--c-gold)] mb-5">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                <path d="M2 12h20" />
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl mb-3">Hyper-Local Economies</h3>
+            <p class="opacity-70 text-sm leading-relaxed">
+              85% of your trip cost goes directly to family-owned boutique
+              hotels, independent local guides, and community-run experiences,
+              ensuring wealth stays where it belongs.
+            </p>
+          </div>
+          <div>
+            <div
+              class="w-12 h-12 rounded-full border border-[color:var(--c-sage)] flex items-center justify-center text-[color:var(--c-sage)] mb-5">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl mb-3">B Corp Certified</h3>
+            <p class="opacity-70 text-sm leading-relaxed">
+              We are legally bound to balance profit with purpose. Our
+              operations, supply chain, and employee benefits undergo rigorous
+              auditing every year to maintain the highest ethical standards.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- ============ TESTIMONIAL SLIDER ============ -->
+    <section class="py-24 md:py-32">
+      <div class="container-x">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 reveal">
+          <div class="max-w-2xl">
+            <p class="ornament mb-5"><span>Traveler stories</span></p>
+            <h2 class="font-display text-4xl md:text-5xl lg:text-6xl balance">
+              Quiet praise, loudly appreciated.
+            </h2>
+          </div>
+          <div class="flex gap-2">
+            <button id="tsPrev"
+              class="w-11 h-11 rounded-full border border-[color:var(--c-line)] grid place-items-center hover:bg-[color:var(--c-forest)] hover:text-[color:var(--c-ivory)] transition"
+              aria-label="Previous testimonial">
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 12H5M12 19l-7-7 7-7" />
+              </svg>
+            </button>
+            <button id="tsNext"
+              class="w-11 h-11 rounded-full border border-[color:var(--c-line)] grid place-items-center hover:bg-[color:var(--c-forest)] hover:text-[color:var(--c-ivory)] transition"
+              aria-label="Next testimonial">
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="tsTrack" class="slider reveal" role="region" aria-label="Testimonials">
+          <!-- slides injected -->
+        </div>
+        <div id="tsDots" class="mt-8 flex justify-center gap-2"></div>
+      </div>
+    </section>
+
+    <!-- ============ VIDEO / MOOD STORY (Autoplayable Nature Video) ============ -->
+    <section id="mood" class="py-24 md:py-32 bg-[color:var(--c-forest)] text-[color:var(--c-ivory)]">
+      <div class="container-x grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 reveal">
+          <p class="ornament mb-5 text-[color:var(--c-ivory)]/60">
+            <span>The Wanderly mood</span>
+          </p>
+          <h2 class="font-display text-4xl md:text-5xl lg:text-6xl balance">
+            Two minutes. A thousand miles.
+          </h2>
+          <p class="mt-6 opacity-75 leading-relaxed max-w-md">
+            Our short film, shot across eight countries in 2025 — a reminder
+            of what travel does, when it's done slowly.
+          </p>
+          <button id="btnActionWatch"
+            class="btn-ghost mt-8 border-[color:var(--c-ivory)]/40 text-[color:var(--c-ivory)] bg-white hover:bg-[color:var(--c-ivory)] hover:text-[color:var(--c-forest)] transition cursor-pointer">
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+            Watch the film
+          </button>
+        </div>
+        <div class="lg:col-span-7 reveal relative group">
+          <div
+            class="rounded-[var(--r-xl)] overflow-hidden aspect-video relative zoom cursor-pointer bg-black shadow-[var(--shadow-lg)]">
+            <!-- Direct CDN Streamable MP4 Video -->
+            <video id="moodVideo" src="https://vjs.zencdn.net/v/oceans.mp4"
+              class="absolute inset-0 w-full h-full object-cover" playsinline loop muted preload="none"
+              aria-label="Ambient film of oceans and landscapes"
+              poster="./assets/images/photo-1501785888041-af3ef285b470.jpg"></video>
+            <!-- Overlay and Play Button -->
+            <div id="videoOverlay"
+              class="absolute inset-0 bg-black/25 group-hover:bg-black/10 transition-all duration-300 flex items-center justify-center">
+              <button id="videoPlayBtn"
+                class="w-20 h-20 rounded-full bg-[color:var(--c-ivory)] text-[color:var(--c-forest)] grid place-items-center shadow-[var(--shadow-lg)] transition hover:scale-105"
+                aria-label="Play video">
+                <svg aria-hidden="true" id="playIcon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+                <svg aria-hidden="true" id="pauseIcon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" class="hidden">
+                  <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- ============ APP DOWNLOAD ============ -->
+    <section class="py-24 md:py-32 bg-[color:var(--c-paper)]">
+      <div class="container-x grid lg:grid-cols-2 gap-14 items-center">
+        <div class="reveal relative order-2 lg:order-1 flex justify-center">
+          <div
+            class="relative w-[280px] h-[580px] rounded-[46px] bg-[color:var(--c-ink)] p-3 shadow-[var(--shadow-lg)]">
+            <div class="w-full h-full rounded-[38px] bg-[color:var(--c-ivory)] overflow-hidden relative">
+              <div class="absolute top-0 left-1/2 -translate-x-1/2 w-28 h-6 bg-[color:var(--c-ink)] rounded-b-2xl">
+              </div>
+              <div class="p-5 pt-10">
+                <p class="text-xs text-[color:var(--c-mute)]">
+                  Good morning, Maya
+                </p>
+                <h4 class="font-display text-2xl mt-1">Your Kyoto trip</h4>
+                <div class="mt-4 rounded-2xl overflow-hidden aspect-[4/3] relative">
+                  <img
+                    src="./assets/images/photo-1492571350019-22de08371fd3.jpg"
+                    alt="Kyoto temple garden" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                </div>
+                <div class="mt-4 rounded-2xl overflow-hidden relative h-28 w-full">
+                  <img
+                    src="./assets/images/photo-1493976040374-85c8e12f0c0e.jpg"
+                    alt="Kyoto pagoda at dusk" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+                </div>
+                <p class="mt-3 text-sm"><strong>Today · 09:00</strong></p>
+                <p class="text-sm text-[color:var(--c-mute)]">
+                  Tea ceremony at Shoren-in
+                </p>
+                <div class="mt-4 flex gap-2 text-xs">
+                  <span class="chip">Map</span><span class="chip">Tickets</span><span class="chip">Contacts</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="absolute -right-4 top-16 w-36 h-56 rounded-3xl bg-[color:var(--c-terra)] text-white p-4 shadow-[var(--shadow-md)] hidden md:block rotate-6">
+            <p class="text-xs uppercase tracking-widest opacity-80">
+              Offline ready
+            </p>
+            <p class="font-display text-xl mt-1">
+              Whole trip, in your pocket.
+            </p>
+          </div>
+        </div>
+
+        <div class="reveal order-1 lg:order-2">
+          <p class="ornament mb-5"><span>The Wanderly app</span></p>
+          <h2 class="font-display text-4xl md:text-5xl lg:text-6xl balance">
+            Travel with your trip in your pocket.
+          </h2>
+          <p class="mt-6 text-[color:var(--c-mute)] text-lg leading-relaxed max-w-lg">
+            Offline maps, translated menus, live train updates, and a direct
+            line to your editor. All inside a single, beautifully designed
+            app.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#" data-placeholder aria-disabled="true"
+              class="inline-flex items-center gap-3 bg-[color:var(--c-ink)] text-white rounded-2xl px-5 py-3 hover:bg-[color:var(--c-forest)] transition">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M17.05 12.04c-.02-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.82 0-2.07-.92-3.41-.9-1.76.03-3.38 1.02-4.28 2.6-1.82 3.16-.46 7.85 1.31 10.41.86 1.25 1.89 2.65 3.23 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.81 1.39-.02 2.27-1.27 3.12-2.52.98-1.43 1.39-2.83 1.41-2.9-.03-.01-2.71-1.04-2.74-4.13zM14.5 4.5c.72-.87 1.2-2.08 1.07-3.29-1.03.04-2.29.69-3.03 1.55-.66.76-1.24 1.99-1.09 3.17 1.16.09 2.33-.59 3.05-1.43z" />
+              </svg>
+              <div class="text-left">
+                <p class="text-[10px] opacity-70">Download on the</p>
+                <p class="font-display text-base leading-none">App Store</p>
+              </div>
+            </a>
+            <a href="#" data-placeholder aria-disabled="true"
+              class="inline-flex items-center gap-3 bg-[color:var(--c-ink)] text-white rounded-2xl px-5 py-3 hover:bg-[color:var(--c-forest)] transition">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M3 20.5V3.5c0-.37.15-.72.44-.96L13.69 12 3.44 21.46A1.22 1.22 0 013 20.5zM16.81 15.12L6.05 21.34l8.49-8.49 2.27 2.27zM20.16 10.81c.5.37.5 1 0 1.37l-2.53 1.48-2.5-2.5 2.5-2.5 2.53 1.48zM6.05 2.66l10.76 6.22-2.27 2.27L6.05 2.66z" />
+              </svg>
+              <div class="text-left">
+                <p class="text-[10px] opacity-70">Get it on</p>
+                <p class="font-display text-base leading-none">Google Play</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section id="newsletter" class="py-24 md:py-32">
+      <div class="container-x">
+        <div class="max-w-3xl mx-auto text-center reveal">
+          <p class="ornament mb-5"><span>The Sunday dispatch</span></p>
+          <h2 class="font-display text-4xl md:text-5xl lg:text-6xl balance">
+            One letter. One destination. Every Sunday.
+          </h2>
+          <p class="mt-6 text-[color:var(--c-mute)] text-lg">
+            No spam, no listicles. A single, beautifully written note from
+            wherever our editors are this week — straight to your inbox.
+          </p>
+
+          <form class="mt-10 flex flex-col sm:flex-row gap-3 max-w-xl mx-auto" data-newsletter
+            aria-label="Newsletter signup">
+            <label class="sr-only" for="newsEmail">Email address</label>
+            <input id="newsEmail" name="email" type="email" autocomplete="email" required placeholder="your@email.com"
+              class="flex-1 rounded-full border border-[color:var(--c-line)] bg-white px-5 py-4 focus:border-[color:var(--c-forest)] focus:outline-none" />
+            <button type="submit" class="btn-primary whitespace-nowrap">
+              Send me the letter
+              <svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M17 7H9M17 7V15" />
+              </svg>
+            </button>
+          </form>
+          <p class="form-status mx-auto max-w-xl text-left" role="status" aria-live="polite"
+            data-newsletter-status hidden></p>
+          <p class="mt-4 text-xs text-[color:var(--c-mute)]">
+            46,218 readers · unsubscribe in one click
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+    <!-- ============ FINAL CTA ============ -->
+    <section id="contact" class="relative overflow-hidden bg-[color:var(--c-forest)] py-24 text-[color:var(--c-ivory)] md:py-28">
+      <div class="absolute -bottom-24 -left-24 h-[500px] w-[500px] rounded-full bg-[color:var(--c-terra)]/15 blur-3xl pointer-events-none" aria-hidden="true"></div>
+      <div class="container-x relative flex flex-col items-start justify-between gap-10 md:flex-row md:items-end">
+        <div class="max-w-2xl">
+          <p class="ornament mb-5 text-[color:var(--c-ivory)]/60"><span>Start your journey</span></p>
+          <h2 class="font-display text-4xl leading-tight balance md:text-6xl">
+            Let's plan something <em class="italic">beautiful</em>.
+          </h2>
+          <p class="mt-5 max-w-lg opacity-75">
+            Tell us a little about the trip you're dreaming of. An editor will reply personally within four working hours.
+          </p>
+        </div>
+        <div class="flex flex-col items-start gap-4">
+          <a href="./contact.html" class="btn-primary !bg-[color:var(--c-ivory)] !text-[color:var(--c-forest)] hover:!text-white">
+            Start the conversation
+            <svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7V15" /></svg>
+          </a>
+          <a href="./pricing.html" class="btn-ghost !border-[color:var(--c-ivory)]/40 !text-[color:var(--c-ivory)] hover:!bg-[color:var(--c-ivory)] hover:!text-[color:var(--c-forest)]">See pricing</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="bg-[color:var(--c-ink)] text-[color:var(--c-ivory)]">
+    <div class="container-x py-20">
+      <div class="grid gap-10 md:grid-cols-12">
+        <div class="md:col-span-4">
+          <a href="./index.html" class="flex items-center gap-2" aria-label="Wanderly home">
+            <svg width="30" height="30" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5" />
+          <path d="M8 20 Q20 6 32 20 Q20 34 8 20Z" stroke="currentColor" stroke-width="1.5" fill="none" />
+          <circle cx="20" cy="20" r="2.5" fill="#C65D3B" />
+        </svg>
+            <span class="font-display text-[22px]">Wanderly</span>
+          </a>
+          <p class="mt-5 max-w-xs text-sm opacity-70">
+            Bespoke travel itineraries, crafted by editors and a thoughtful AI. Est. 2016, London.
+          </p>
+          <p class="mt-4 max-w-xs text-xs opacity-60">
+            A free, open-source travel website template.
+            <a class="ulink text-white" href="https://github.com/jawadiftikhar-dev/wanderly-travel-agency" target="_blank" rel="noopener">Download it on GitHub</a>.
+          </p>
+          <ul class="mt-6 flex gap-3" aria-label="Social media">
+            <li><a href="#" data-placeholder aria-disabled="true" aria-label="Instagram" class="grid h-10 w-10 place-items-center rounded-full border border-white/20 transition hover:bg-white hover:text-[color:var(--c-ink)]"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a></li>
+            <li><a href="#" data-placeholder aria-disabled="true" aria-label="Pinterest" class="grid h-10 w-10 place-items-center rounded-full border border-white/20 transition hover:bg-white hover:text-[color:var(--c-ink)]"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.915 15.452c-.07-.633-.134-1.606.027-2.297.146-.625.938-3.977.938-3.977s-.239-.479-.239-1.187c0-1.113.645-1.943 1.448-1.943.682 0 1.012.512 1.012 1.127 0 .686-.437 1.712-.663 2.663-.188.796.4 1.446 1.185 1.446 1.422 0 2.515-1.5 2.515-3.664 0-1.915-1.377-3.254-3.342-3.254-2.276 0-3.612 1.707-3.612 3.471 0 .688.265 1.425.595 1.826a.24.24 0 0 1 .056.23c-.061.252-.196.796-.222.907-.035.146-.116.177-.268.107-1-.465-1.624-1.926-1.624-3.1 0-2.523 1.834-4.84 5.286-4.84 2.775 0 4.932 1.977 4.932 4.62 0 2.757-1.739 4.976-4.151 4.976-.811 0-1.573-.421-1.834-.919l-.498 1.902c-.181.695-.669 1.566-.995 2.097A8 8 0 1 0 8 0" /></svg></a></li>
+            <li><a href="#" data-placeholder aria-disabled="true" aria-label="YouTube" class="grid h-10 w-10 place-items-center rounded-full border border-white/20 transition hover:bg-white hover:text-[color:var(--c-ink)]"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor"></polygon></svg></a></li>
+            <li><a href="#" data-placeholder aria-disabled="true" aria-label="TikTok" class="grid h-10 w-10 place-items-center rounded-full border border-white/20 transition hover:bg-white hover:text-[color:var(--c-ink)]"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z" /></svg></a></li>
+            <li><a href="#" data-placeholder aria-disabled="true" aria-label="Facebook" class="grid h-10 w-10 place-items-center rounded-full border border-white/20 transition hover:bg-white hover:text-[color:var(--c-ink)]"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951" /></svg></a></li>
+          </ul>
+        </div>
+
+        <nav class="md:col-span-2" aria-label="Explore">
+          <p class="mb-4 text-xs uppercase tracking-widest opacity-60">Explore</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./destinations.html" class="ulink">Destinations</a></li>
+            <li><a href="./itineraries.html" class="ulink">Itineraries</a></li>
+            <li><a href="./experiences.html" class="ulink">Experiences</a></li>
+            <li><a href="./journal.html" class="ulink">Journal</a></li>
+          </ul>
+        </nav>
+
+        <nav class="md:col-span-2" aria-label="Company">
+          <p class="mb-4 text-xs uppercase tracking-widest opacity-60">Company</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./about.html" class="ulink">About</a></li>
+            <li><a href="./editors.html" class="ulink">Editors</a></li>
+            <li><a href="./pricing.html" class="ulink">Pricing</a></li>
+            <li><a href="./contact.html" class="ulink">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav class="md:col-span-2" aria-label="Support">
+          <p class="mb-4 text-xs uppercase tracking-widest opacity-60">Support</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./faq.html" class="ulink">FAQ</a></li>
+            <li><a href="./privacy.html" class="ulink">Privacy</a></li>
+            <li><a href="./terms.html" class="ulink">Terms</a></li>
+            <li><a href="./index.html#newsletter" class="ulink">Newsletter</a></li>
+          </ul>
+        </nav>
+
+        <div class="md:col-span-2">
+          <p class="mb-4 text-xs uppercase tracking-widest opacity-60">Offices</p>
+          <ul class="space-y-2 text-sm opacity-80">
+            <li>London</li>
+            <li>New York</li>
+            <li>Kyoto</li>
+            <li>Cape Town</li>
+          </ul>
+          <p class="mt-4 text-xs opacity-60">GMT &middot; 09:00&ndash;18:00</p>
+        </div>
+      </div>
+
+      <div class="mt-16 flex flex-col gap-4 border-t border-white/15 pt-8 text-xs text-white/60 md:flex-row md:items-center md:justify-between">
+        <p>&copy; 2026 Wanderly Ltd. All journeys reserved.</p>
+        <p class="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <a class="ulink text-white" href="https://github.com/jawadiftikhar-dev/wanderly-travel-agency" target="_blank" rel="noopener">Download this site</a>
+          <span aria-hidden="true">&middot;</span>
+          <span>Built by <a class="ulink text-white" href="https://www.jawadiftikhar.com" target="_blank" rel="noopener">Jawad Iftikhar</a></span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+     SCRIPTS 
+     ========================================================= -->
+
+  <script src="./scripts/core.js"></script>
+  <script src="./scripts/data.js"></script>
+  <script src="./scripts/modules.js"></script>
+  <script src="./scripts/bootstrap.js"></script>
+
+</body>
+
+</html>

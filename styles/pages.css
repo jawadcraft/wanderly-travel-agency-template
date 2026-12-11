@@ -1,0 +1,534 @@
+/* ==========================================================================
+   INTERIOR PAGE PATTERNS
+   Shared by every page except the landing page. Loaded after
+   design-system.css and global.css so it can build on their tokens.
+   ========================================================================== */
+
+/* --- Page hero ----------------------------------------------------------- */
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(2rem, 5vw, 4rem) clamp(2rem, 4vw, 3.25rem);
+  border-bottom: 1px solid var(--c-line);
+}
+
+.page-numeral {
+  position: absolute;
+  top: -0.42em;
+  right: -0.05em;
+  font-family: "Fraunces", serif;
+  font-size: clamp(9rem, 28vw, 24rem);
+  line-height: 1;
+  color: var(--c-forest);
+  opacity: 0.04;
+  pointer-events: none;
+  user-select: none;
+}
+
+.page-hero h1 em {
+  color: var(--c-terra-text);
+  font-style: italic;
+  font-weight: 300;
+}
+
+.page-lede {
+  margin-top: 1.5rem;
+  max-width: 62ch;
+  font-size: var(--text-lg);
+  line-height: 1.6;
+  color: var(--c-mute);
+}
+
+.page-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--c-line);
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--c-mute);
+}
+
+.page-meta strong {
+  color: var(--c-ink);
+  font-weight: 600;
+}
+
+/* --- Breadcrumbs --------------------------------------------------------- */
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-mute);
+}
+
+.crumbs li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.crumbs li + li::before {
+  content: "/";
+  opacity: 0.45;
+}
+
+.crumbs a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.crumbs a:hover {
+  color: var(--c-forest);
+}
+
+.crumbs [aria-current="page"] {
+  color: var(--c-ink);
+}
+
+/* --- Filter bar ---------------------------------------------------------- */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.filter-count {
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--c-mute);
+}
+
+.filter-empty {
+  padding: 3rem 1rem;
+  text-align: center;
+  border: 1px dashed var(--c-line);
+  border-radius: var(--r-lg);
+  color: var(--c-mute);
+}
+
+/* --- Fact rail ----------------------------------------------------------- */
+.fact-rail {
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-lg);
+  background: var(--c-paper);
+  overflow: hidden;
+}
+
+.fact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem 1.25rem;
+}
+
+.fact + .fact {
+  border-top: 1px solid var(--c-line);
+}
+
+.fact-label {
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--c-mute);
+}
+
+.fact-value {
+  font-family: "Fraunces", serif;
+  font-size: var(--text-md);
+  line-height: 1.35;
+}
+
+/* --- Day-by-day (native details) ----------------------------------------- */
+.day-item {
+  border-top: 1px solid var(--c-line);
+}
+
+.day-item:last-child {
+  border-bottom: 1px solid var(--c-line);
+}
+
+.day-summary {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 1.25rem 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.day-summary::-webkit-details-marker {
+  display: none;
+}
+
+.day-num {
+  flex: none;
+  width: 4.5rem;
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--c-terra-text);
+  font-weight: 600;
+}
+
+.day-title {
+  font-family: "Fraunces", serif;
+  font-size: var(--text-md);
+  line-height: 1.3;
+}
+
+.day-place {
+  margin-left: auto;
+  font-size: var(--text-xs);
+  color: var(--c-mute);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.day-plus {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--c-line);
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  transition:
+    transform 0.3s var(--ease),
+    background 0.3s,
+    color 0.3s,
+    border-color 0.3s;
+}
+
+.day-item[open] .day-plus {
+  transform: rotate(45deg);
+  background: var(--c-forest);
+  color: var(--c-ivory);
+  border-color: var(--c-forest);
+}
+
+.day-summary:hover .day-plus {
+  border-color: var(--c-forest);
+}
+
+.day-body {
+  padding: 0 0 1.5rem 5.5rem;
+  color: var(--c-mute);
+}
+
+.day-body p {
+  max-width: 68ch;
+}
+
+.day-moments {
+  margin-top: 0.9rem;
+  display: grid;
+  gap: 0.5rem;
+  font-size: var(--text-sm);
+}
+
+.day-moments li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.day-moments li::before {
+  content: "·";
+  color: var(--c-terra);
+  font-weight: bold;
+}
+
+@media (max-width: 640px) {
+  .day-body {
+    padding-left: 0;
+  }
+
+  .day-place {
+    display: none;
+  }
+}
+
+/* --- Long-form prose ----------------------------------------------------- */
+.prose-w {
+  max-width: 72ch;
+  font-size: var(--text-base);
+  line-height: 1.75;
+  color: var(--c-ink);
+}
+
+.prose-w > * + * {
+  margin-top: 1.15em;
+}
+
+.prose-w h2 {
+  font-family: "Fraunces", serif;
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin-top: 2.2em;
+}
+
+.prose-w h3 {
+  font-family: "Fraunces", serif;
+  font-size: var(--text-xl);
+  font-weight: 600;
+  margin-top: 1.8em;
+}
+
+.prose-w p {
+  text-wrap: pretty;
+}
+
+.prose-w ul,
+.prose-w ol {
+  padding-left: 1.4rem;
+}
+
+.prose-w ul {
+  list-style: disc;
+}
+
+.prose-w ol {
+  list-style: decimal;
+}
+
+.prose-w li + li {
+  margin-top: 0.35em;
+}
+
+.prose-w a {
+  color: var(--c-forest);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prose-w a:hover {
+  color: var(--c-terra-text);
+}
+
+.prose-w strong {
+  font-weight: 600;
+}
+
+.prose-w blockquote {
+  border-left: 2px solid var(--c-terra);
+  padding-left: 1.25rem;
+  font-family: "Fraunces", serif;
+  font-size: var(--text-xl);
+  font-style: italic;
+  line-height: 1.45;
+}
+
+.prose-w img {
+  border-radius: var(--r-md);
+}
+
+.prose-w figcaption {
+  font-size: var(--text-xs);
+  color: var(--c-mute);
+  margin-top: 0.5rem;
+}
+
+.prose-w hr {
+  border: 0;
+  border-top: 1px solid var(--c-line);
+  margin-block: 2.5em;
+}
+
+.prose-w code {
+  font-size: 0.9em;
+  background: var(--c-paper);
+  padding: 0.15em 0.4em;
+  border-radius: var(--r-sm);
+}
+
+/* --- Drop cap ------------------------------------------------------------ */
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Fraunces", serif;
+  font-size: 4.2em;
+  line-height: 0.82;
+  padding: 0.08em 0.12em 0 0;
+  color: var(--c-forest);
+}
+
+/* --- Pull quote ---------------------------------------------------------- */
+.pullquote {
+  margin-block: 2.5rem;
+  padding: 1.5rem 0 1.5rem 1.5rem;
+  border-left: 2px solid var(--c-terra);
+  font-family: "Fraunces", serif;
+  font-size: var(--text-2xl);
+  font-style: italic;
+  line-height: 1.35;
+  color: var(--c-forest);
+}
+
+/* --- Article meta -------------------------------------------------------- */
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  font-size: var(--text-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-mute);
+}
+
+.article-meta .sep {
+  opacity: 0.5;
+}
+
+/* --- Comparison table ---------------------------------------------------- */
+.compare-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-lg);
+}
+
+.compare-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 0.95rem 1.1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--c-line);
+  vertical-align: top;
+}
+
+.compare-table tbody tr:last-child th,
+.compare-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.compare-table thead th {
+  font-family: "Fraunces", serif;
+  font-size: var(--text-md);
+  font-weight: 600;
+  background: var(--c-paper);
+}
+
+.compare-table tbody th {
+  font-weight: 500;
+  color: var(--c-mute);
+  width: 34%;
+}
+
+.compare-table .tick {
+  color: var(--c-forest);
+  font-weight: 700;
+}
+
+/* --- Office / info cards ------------------------------------------------- */
+.info-card {
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-md);
+  padding: 1.5rem;
+  background: var(--c-paper);
+}
+
+/* --- Standard form fields ------------------------------------------------ */
+.form-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.form-field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.form-field label {
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--c-mute);
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-md);
+  background: var(--c-white);
+  color: var(--c-ink);
+  font: inherit;
+  font-size: var(--text-base);
+  transition:
+    border-color 0.3s,
+    box-shadow 0.3s;
+}
+
+.form-field :is(input, select, textarea):focus {
+  outline: none;
+  border-color: var(--c-forest);
+  box-shadow: 0 0 0 3px rgba(14, 59, 46, 0.12);
+}
+
+.form-field :is(input, select, textarea)[aria-invalid="true"] {
+  border-color: var(--c-terra-2);
+}
+
+.form-field .hint {
+  font-size: var(--text-xs);
+  color: var(--c-mute);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* --- 404 ----------------------------------------------------------------- */
+.error-stage {
+  position: relative;
+  overflow: hidden;
+  min-height: clamp(420px, 70vh, 720px);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.error-code {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-family: "Fraunces", serif;
+  font-size: clamp(10rem, 34vw, 28rem);
+  line-height: 1;
+  color: var(--c-forest);
+  opacity: 0.05;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* --- Small layout helpers ------------------------------------------------ */
+.flow > * + * {
+  margin-top: var(--space-md);
+}
+
+/* --- Styled map embeds ---------------------------------------------------- */
+.map-frame {
+  filter: grayscale(0.9) contrast(1.1) sepia(0.15) brightness(0.95);
+}

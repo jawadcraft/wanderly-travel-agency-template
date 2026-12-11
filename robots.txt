@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Utility page - not part of the site's content
+Disallow: /404.html
+
+Sitemap: https://jawadiftikhar-dev.github.io/wanderly-travel-agency/sitemap.xml
