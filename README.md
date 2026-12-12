@@ -23,7 +23,7 @@ Built as a **static multipage site** with plain HTML, CSS and JavaScript, styled
 | Build      | Tailwind CLI only (`@tailwindcss/cli`)           |
 | Preview    | Zero-dependency Node static server               |
 | Fonts      | Self-hosted Fraunces + Inter (latin, latin-ext)  |
-| Images     | Self-hosted generated imagery in `assets/images/generated/` |
+| Images     | Self-hosted in `assets/images/` (banners, destinations, people, stays, cuisine) |
 
 ---
 
@@ -88,13 +88,10 @@ wanderly-travelAgency/
 │   ├── bootstrap.js            # runs App.init()
 │   └── tools/                  # dev-only scripts (serve, check, icons)
 ├── assets/
-│   ├── images/generated/       # self-hosted generated imagery
-│   ├── brand/                  # logo mark
-│   ├── fonts/                  # Fraunces + Inter woff2
-│   ├── favicon-16.png
-│   ├── favicon-32.png
-│   ├── apple-touch-icon.png
-│   └── og-image.png
+│   ├── ASSET-LICENSES.md       # ownership of images, icons and fonts
+│   ├── images/                 # banners, destinations, people, stays, cuisine
+│   ├── brand/                  # logo, favicons, touch icon, social card
+│   └── fonts/                  # Fraunces + Inter woff2
 ├── robots.txt
 ├── sitemap.xml
 └── package.json
@@ -175,13 +172,13 @@ deployment - or I can make this template yours.
   `data-placeholder` / `aria-disabled="true"` until real accounts exist.
 - **Legal copy** is a reasonable template for the fictional brand - have a lawyer
   review it before using it for a real business.
-- **Assets:** all imagery is AI-generated and belongs to the site owner; fonts are
-  OFL. See [LICENSES.md](LICENSES.md) for details.
+- **Assets:** all imagery was created for this project and belongs to Jawad Iftikhar;
+  fonts are OFL. See [assets/ASSET-LICENSES.md](assets/ASSET-LICENSES.md) for details.
 
 ## Credits
 
 - Design & development by [Jawad Iftikhar](https://www.jawadiftikhar.com).
 - Typefaces: [Fraunces](https://fonts.google.com/specimen/Fraunces) and
   [Inter](https://fonts.google.com/specimen/Inter) (SIL Open Font License).
-- All imagery generated with Recraft V4.1 Flash V2 (see [LICENSES.md](LICENSES.md)).
+- All imagery created for this project by Jawad Iftikhar (see [assets/ASSET-LICENSES.md](assets/ASSET-LICENSES.md)).
 - Wanderly is a fictional brand used for this template.

@@ -17,6 +17,6 @@ for (const [name, size] of targets) {
   await sharp(SRC)
     .resize(size, size, { fit: 'cover', position: 'centre' })
     .png({ compressionLevel: 9 })
-    .toFile(path.join(ROOT, 'assets', name));
-  console.log('wrote assets/' + name);
+    .toFile(path.join(ROOT, 'assets', 'brand', name));
+  console.log('wrote assets/brand/' + name);
 }

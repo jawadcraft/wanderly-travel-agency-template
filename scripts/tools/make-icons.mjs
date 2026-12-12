@@ -5,7 +5,7 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 
 const ROOT = path.resolve(import.meta.dirname, '../..');
-const OUT = path.join(ROOT, 'assets');
+const OUT = path.join(ROOT, 'assets/brand');
 
 /* --------------------------------------------------------------------------
    Minimal PNG encoder (RGBA, 8-bit)

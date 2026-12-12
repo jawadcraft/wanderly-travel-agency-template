@@ -1,11 +1,18 @@
-// Re-encodes the generated imagery for the web: max 1600px, WebP quality 80.
+// Re-encodes the site's imagery for the web: max 1600px, WebP quality 80.
 // Usage: node scripts/tools/optimize-images.mjs
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 
 const ROOT = path.resolve(import.meta.dirname, '../..');
-const DIRS = ['assets/images/generated', 'assets/brand'];
+const DIRS = [
+  'assets/images/banners',
+  'assets/images/cuisine',
+  'assets/images/destinations',
+  'assets/images/people',
+  'assets/images/stays',
+  'assets/brand',
+];
 
 let before = 0;
 let after = 0;
