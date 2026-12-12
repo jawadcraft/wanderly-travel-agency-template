@@ -23,7 +23,7 @@ Built as a **static multipage site** with plain HTML, CSS and JavaScript, styled
 | Build      | Tailwind CLI only (`@tailwindcss/cli`)           |
 | Preview    | Zero-dependency Node static server               |
 | Fonts      | Self-hosted Fraunces + Inter (latin, latin-ext)  |
-| Images     | Self-hosted in `assets/images/` (Unsplash) and `assets/images/generated/` (brand imagery) |
+| Images     | Self-hosted generated imagery in `assets/images/generated/` |
 
 ---
 
@@ -88,7 +88,8 @@ wanderly-travelAgency/
 │   ├── bootstrap.js            # runs App.init()
 │   └── tools/                  # dev-only scripts (serve, check, icons)
 ├── assets/
-│   ├── images/                 # self-hosted photography
+│   ├── images/generated/       # self-hosted generated imagery
+│   ├── brand/                  # logo mark
 │   ├── fonts/                  # Fraunces + Inter woff2
 │   ├── favicon.svg
 │   ├── apple-touch-icon.png
@@ -173,13 +174,13 @@ deployment - or I can make this template yours.
   `data-placeholder` / `aria-disabled="true"` until real accounts exist.
 - **Legal copy** is a reasonable template for the fictional brand - have a lawyer
   review it before using it for a real business.
-- **Assets:** generated brand imagery belongs to the site owner; stock photography is
-  Unsplash-licensed and fonts are OFL. See [LICENSES.md](LICENSES.md) for details.
+- **Assets:** all imagery is AI-generated and belongs to the site owner; fonts are
+  OFL. See [LICENSES.md](LICENSES.md) for details.
 
 ## Credits
 
 - Design & development by [Jawad Iftikhar](https://www.jawadiftikhar.com).
 - Typefaces: [Fraunces](https://fonts.google.com/specimen/Fraunces) and
   [Inter](https://fonts.google.com/specimen/Inter) (SIL Open Font License).
-- Photography from [Unsplash](https://unsplash.com) (Unsplash License), self-hosted.
+- All imagery generated with Recraft V4.1 Flash V2 (see [LICENSES.md](LICENSES.md)).
 - Wanderly is a fictional brand used for this template.

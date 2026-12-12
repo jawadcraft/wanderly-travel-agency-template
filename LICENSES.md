@@ -1,22 +1,19 @@
 # Licenses & Credits
 
-## Brand and generated imagery
+## Imagery
 
-The images in `assets/brand/` and `assets/images/generated/` were created for this
-website with AI image generation (Recraft V4.1 Flash V2 via OpenRouter), directed by
-the site owner. They are original works produced for this project and are the
-property of **Jawad Iftikhar / Wanderly**.
+Every image used by the website - in `assets/images/generated/` and the brand assets in
+`assets/brand/` - was generated for this project with AI image generation (Recraft
+V4.1 Flash V2 via OpenRouter) at the direction of the site owner. No third-party stock
+photography is bundled.
+
+They are original works produced for this website and are the property of **Jawad
+Iftikhar / Wanderly**.
 
 **© 2026 Jawad Iftikhar. All rights reserved.**
 
-The generated brand assets belong to this website and its owner. They may not be
-reused, resold, or redistributed as standalone assets without written permission.
-
-## Photography
-
-The remaining photographs in `assets/images/` come from [Unsplash](https://unsplash.com)
-and are used under the [Unsplash License](https://unsplash.com/license) (free to use,
-no attribution required). They are self-hosted for performance.
+The imagery belongs to this website and its owner. It may not be reused, resold, or
+redistributed as standalone assets without written permission.
 
 ## Fonts
 
