@@ -1,7 +1,9 @@
 # Wanderly
 
-A bespoke travel agency website: a quiet-luxury editorial brand for a London travel
-studio that pairs human editors with an AI concierge.
+![Wanderly brand mark](assets/brand/wanderly-logo.webp)
+
+A bespoke travel agency website: a quiet-luxury editorial brand for a Lahore travel
+studio that pairs human editors with an AI concierge. Founded 2016, Lahore, Pakistan.
 
 Built as a **static multipage site** with plain HTML, CSS and JavaScript, styled with
 **Tailwind CSS v4**. No framework, no bundler, no TypeScript.
@@ -21,7 +23,7 @@ Built as a **static multipage site** with plain HTML, CSS and JavaScript, styled
 | Build      | Tailwind CLI only (`@tailwindcss/cli`)           |
 | Preview    | Zero-dependency Node static server               |
 | Fonts      | Self-hosted Fraunces + Inter (latin, latin-ext)  |
-| Images     | Self-hosted in `assets/images/`                  |
+| Images     | Self-hosted in `assets/images/` (Unsplash) and `assets/images/generated/` (brand imagery) |
 
 ---
 
@@ -171,6 +173,8 @@ deployment - or I can make this template yours.
   `data-placeholder` / `aria-disabled="true"` until real accounts exist.
 - **Legal copy** is a reasonable template for the fictional brand - have a lawyer
   review it before using it for a real business.
+- **Assets:** generated brand imagery belongs to the site owner; stock photography is
+  Unsplash-licensed and fonts are OFL. See [LICENSES.md](LICENSES.md) for details.
 
 ## Credits
 

@@ -11,12 +11,14 @@
         "Slow & cultural": [
             { t: "10 days in Portugal's Alentejo", p: "Whitewashed villages, long lunches, cork-oak plains.", i: "./assets/images/photo-1548013146-72479768bada.jpg" },
             { t: "12 days along the Silk Road", p: "Samarkand to Bukhara, with a local historian.", i: "./assets/images/photo-1519817914152-22d216bb9170.jpg" },
-            { t: "7 days in Kyoto, slowly", p: "Temples at dawn, omakase at dusk.", i: "./assets/images/photo-1492571350019-22de08371fd3.jpg" }
+            { t: "7 days in Kyoto, slowly", p: "Temples at dawn, omakase at dusk.", i: "./assets/images/photo-1492571350019-22de08371fd3.jpg" },
+            { t: "10 days in Hunza & Skardu", p: "Karakoram roads, apricot orchards and a fort above the river.", i: "./assets/images/generated/hunza-valley.webp" }
         ],
         Adventure: [
             { t: "14 days in Patagonia", p: "W-trek, glaciers, and estancia nights.", i: "./assets/images/photo-1464822759023-fed622ff2c3b.jpg" },
             { t: "9 days in Iceland's highlands", p: "Super-jeeps, hot springs, and aurora hunts.", i: "./assets/images/photo-1483347756197-71ef80e95f73.jpg" },
-            { t: "11 days in Namibia", p: "Self-drive through dunes, Skeleton Coast.", i: "./assets/images/photo-1509316785289-025f5b846b35.jpg" }
+            { t: "11 days in Namibia", p: "Self-drive through dunes, Skeleton Coast.", i: "./assets/images/photo-1509316785289-025f5b846b35.jpg" },
+            { t: "8 days in the Karakoram", p: "Glacier walks and high passes with Balti guides.", i: "./assets/images/generated/skardu-karakoram.webp" }
         ],
         Romance: [
             { t: "7 days on the Amalfi Coast", p: "Cliffside suites, private boats, lemon groves.", i: "./assets/images/photo-1533105079780-92b9be482077.jpg" },
