@@ -166,13 +166,7 @@ const drawMark = (c, { cx, cy, radius, stroke, ring, dot, lens }) => {
 
 fs.mkdirSync(OUT, { recursive: true });
 
-// 180 x 180 touch icon
-const icon = canvas(180, 180, 4);
-icon.fill(FOREST);
-drawMark(icon, { cx: 90, cy: 90, radius: 58, stroke: 5, ring: IVORY, dot: 9, lens: 5 });
-fs.writeFileSync(path.join(OUT, 'apple-touch-icon.png'), icon.toPNG());
-
-// 1200 x 630 social card
+// 1200 x 630 social card (favicons are built separately from the brand logo).
 const og = canvas(1200, 630, 2);
 og.fill(IVORY);
 drawMark(og, { cx: 600, cy: 262, radius: 108, stroke: 7, ring: FOREST, dot: 17, lens: 7 });
@@ -180,4 +174,4 @@ og.polyline([[420, 486], [780, 486]], 2, FOREST);
 og.polyline([[560, 520], [640, 520]], 2, TERRA);
 fs.writeFileSync(path.join(OUT, 'og-image.png'), og.toPNG());
 
-console.log('assets written: apple-touch-icon.png, og-image.png');
+console.log('assets written: og-image.png');

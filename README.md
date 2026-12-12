@@ -91,7 +91,8 @@ wanderly-travelAgency/
 │   ├── images/generated/       # self-hosted generated imagery
 │   ├── brand/                  # logo mark
 │   ├── fonts/                  # Fraunces + Inter woff2
-│   ├── favicon.svg
+│   ├── favicon-16.png
+│   ├── favicon-32.png
 │   ├── apple-touch-icon.png
 │   └── og-image.png
 ├── robots.txt

@@ -9,7 +9,7 @@
     "watch:css": "tailwindcss -i ./styles/tailwind.src.css -o ./styles/tailwind.css --watch",
     "serve": "node ./scripts/tools/serve.mjs",
     "check": "node ./scripts/tools/check-site.mjs",
-    "icons": "node ./scripts/tools/make-icons.mjs",
+    "icons": "node ./scripts/tools/make-icons.mjs && node ./scripts/tools/make-favicons.mjs",
     "optimize:images": "node ./scripts/tools/optimize-images.mjs"
   },
   "devDependencies": {
