@@ -10,7 +10,8 @@
     "serve": "node ./scripts/tools/serve.mjs",
     "check": "node ./scripts/tools/check-site.mjs",
     "icons": "node ./scripts/tools/make-icons.mjs && node ./scripts/tools/make-favicons.mjs",
-    "optimize:images": "node ./scripts/tools/optimize-images.mjs"
+    "optimize:images": "node ./scripts/tools/optimize-images.mjs",
+    "qa": "node scripts/qa.mjs"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.18",

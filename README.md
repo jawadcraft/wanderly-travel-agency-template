@@ -1,5 +1,8 @@
 # Wanderly
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/wanderly-travel-agency-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/wanderly-travel-agency-template).
+
 ![Wanderly brand mark](assets/brand/wanderly-logo.webp)
 
 A bespoke travel agency website: a quiet-luxury editorial brand for a Lahore travel
@@ -182,3 +185,11 @@ deployment - or I can make this template yours.
   [Inter](https://fonts.google.com/specimen/Inter) (SIL Open Font License).
 - All imagery created for this project by Jawad Iftikhar (see [assets/ASSET-LICENSES.md](assets/ASSET-LICENSES.md)).
 - Wanderly is a fictional brand used for this template.
+
+---
+
+## License and asset ownership
+
+The source code is MIT licensed - see [LICENSES.md](LICENSES.md).
+
+All custom resources - imagery, brand marks, editorial content and other original assets - are the property of Wanderly and are licensed by [Jawad Iftikhar](https://www.jawadiftikhar.com). They are not covered by the MIT license and may not be reused without written permission.
