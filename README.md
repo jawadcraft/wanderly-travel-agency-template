@@ -9,7 +9,7 @@ Built as a **static multipage site** with plain HTML, CSS and JavaScript, styled
 **Tailwind CSS v4**. No framework, no bundler, no TypeScript.
 
 **Live demo:** https://wanderly.jawadiftikhar.com/
-**Download:** https://github.com/jawadiftikhar-dev/wanderly-travel-agency-template
+**Download:** https://github.com/jawadcraft/wanderly-travel-agency-template
 
 ---
 
