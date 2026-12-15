@@ -8,7 +8,7 @@ studio that pairs human editors with an AI concierge. Founded 2016, Lahore, Paki
 Built as a **static multipage site** with plain HTML, CSS and JavaScript, styled with
 **Tailwind CSS v4**. No framework, no bundler, no TypeScript.
 
-**Live demo:** https://jawadiftikhar-dev.github.io/wanderly-travel-agency/
+**Live demo:** https://wanderly.jawadiftikhar.com/
 **Download:** https://github.com/jawadiftikhar-dev/wanderly-travel-agency
 
 ---
@@ -162,7 +162,7 @@ deployment - or I can make this template yours.
 
 ## Deployment notes
 
-- **Live site:** https://jawadiftikhar-dev.github.io/wanderly-travel-agency/ (GitHub Pages,
+- **Live site:** https://wanderly.jawadiftikhar.com/ (GitHub Pages,
   `main` branch root).
 - **Canonical URLs** use the Pages address above. Change them (plus `sitemap.xml` and
   `robots.txt`) when you deploy to your own domain.
