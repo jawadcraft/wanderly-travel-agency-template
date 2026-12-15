@@ -9,7 +9,7 @@ Built as a **static multipage site** with plain HTML, CSS and JavaScript, styled
 **Tailwind CSS v4**. No framework, no bundler, no TypeScript.
 
 **Live demo:** https://wanderly.jawadiftikhar.com/
-**Download:** https://github.com/jawadiftikhar-dev/wanderly-travel-agency
+**Download:** https://github.com/jawadiftikhar-dev/wanderly-travel-agency-template
 
 ---
 
@@ -162,10 +162,10 @@ deployment - or I can make this template yours.
 
 ## Deployment notes
 
-- **Live site:** https://wanderly.jawadiftikhar.com/ (GitHub Pages,
-  `main` branch root).
-- **Canonical URLs** use the Pages address above. Change them (plus `sitemap.xml` and
-  `robots.txt`) when you deploy to your own domain.
+- **Live site:** https://wanderly.jawadiftikhar.com/ (custom subdomain on
+  Hostinger DNS, served by GitHub Pages from the `main` branch root).
+- **Canonical URLs** use the custom domain above. Change them (plus `sitemap.xml`
+  and `robots.txt`) when you deploy elsewhere.
 - **Forms are front-end demos.** `data-contact` / `data-newsletter` validate and show
   a success message but send nothing. Wire them to your endpoint in `scripts/modules.js`.
 - **Placeholder links:** social icons and app-store buttons are marked
