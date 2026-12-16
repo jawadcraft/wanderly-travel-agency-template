@@ -2,6 +2,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/wanderly-travel-agency-template/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/wanderly-travel-agency-template).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/wanderly.html](https://docs.jawadiftikhar.com/docs/wanderly.html) - setup, customisation, deployment and connecting real data.
 
 ![Wanderly brand mark](assets/brand/wanderly-logo.webp)
 
